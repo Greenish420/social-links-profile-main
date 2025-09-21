@@ -1,0 +1,14 @@
+@font-face {
+    font-family: interB;
+    src: url(./assets/fonts/static/Inter-Bold.ttf);
+}
+
+@font-face {
+    font-family: interR;
+    src: url(./assets/fonts/static/Inter-Regular.ttf);
+}
+
+@font-face {
+    font-family: interS;
+    src: url(./assets/fonts/static/Inter-SemiBold.ttf);
+}
