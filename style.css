@@ -90,6 +90,14 @@ html,body{
     color: #141414ff;
 }
 
+.button:active{
+    box-shadow: none;
+    /* color:rgb(255, 255, 255); */
+    background-color: rgb(153, 196, 25);
+    transform:scale(0.94);
+
+}
+
 
 
 
